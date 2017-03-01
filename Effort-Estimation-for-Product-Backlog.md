@@ -6,6 +6,7 @@
 | 4  | I can create my own plan and   invite my friend to my plan (create group)             | 13                |   |   |
 | 5  | I can find traveler near me   & search friends                                        | 8                 |   |   |
 | 6  | I can chat with my friends                                                            | 8                 |   |   |
-| 7  | I can join group of stranger   traveler                                               | 8                 |   |   |
+| 7  | I can join group of stranger   traveler                                               | 13                |   |   |
 | 8  | I can give feedback and rate to   another friends                                     | 8                 |   |   |
 | 9  | Find hotel & restaurant   promo.                                                      | 13                |   |   |
+|    | Total                                                                                 | 87                |   |   |
