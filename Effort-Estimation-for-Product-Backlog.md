@@ -1,29 +1,11 @@
-+----+---------------------------------------------------------+-------------------+--+--+
-| No | Product Backlog                                         | Effort Estimation |  |  |
-+----+---------------------------------------------------------+-------------------+--+--+
-| 1  | As a travel I can login using                           | 8                 |  |  |
-|    |   Google and Facebook Account or I can sign-up manually |                   |  |  |
-+----+---------------------------------------------------------+-------------------+--+--+
-| 2  | I can set up my profile and                             | 8                 |  |  |
-|    |   share photos                                          |                   |  |  |
-+----+---------------------------------------------------------+-------------------+--+--+
-| 3  |  I can see recommended destination each                 | 8                 |  |  |
-|    |   country                                               |                   |  |  |
-+----+---------------------------------------------------------+-------------------+--+--+
-| 4  | I can create my own plan and                            | 13                |  |  |
-|    |   invite my friend to my plan (create group)            |                   |  |  |
-+----+---------------------------------------------------------+-------------------+--+--+
-| 5  | I can find traveler near me                             | 8                 |  |  |
-|    |   & search friends                                      |                   |  |  |
-+----+---------------------------------------------------------+-------------------+--+--+
-| 6  | I can chat with my friends                              | 8                 |  |  |
-+----+---------------------------------------------------------+-------------------+--+--+
-| 7  | I can join group of stranger                            | 8                 |  |  |
-|    |   traveler                                              |                   |  |  |
-+----+---------------------------------------------------------+-------------------+--+--+
-| 8  | I can give feedback and rate to                         | 8                 |  |  |
-|    |   another friends                                       |                   |  |  |
-+----+---------------------------------------------------------+-------------------+--+--+
-| 9  | Find hotel & restaurant                                 | 13                |  |  |
-|    |   promo.                                                |                   |  |  |
-+----+---------------------------------------------------------+-------------------+--+--+
+| No | Product Backlog                                                                       | Effort Estimation |   |   |
+|----|---------------------------------------------------------------------------------------|-------------------|---|---|
+| 1  | As a travel I can login using   Google and Facebook Account or I can sign-up manually | 8                 |   |   |
+| 2  | I can set up my profile and   share photos                                            | 8                 |   |   |
+| 3  |  I can see recommended destination each   country                                     | 8                 |   |   |
+| 4  | I can create my own plan and   invite my friend to my plan (create group)             | 13                |   |   |
+| 5  | I can find traveler near me   & search friends                                        | 8                 |   |   |
+| 6  | I can chat with my friends                                                            | 8                 |   |   |
+| 7  | I can join group of stranger   traveler                                               | 8                 |   |   |
+| 8  | I can give feedback and rate to   another friends                                     | 8                 |   |   |
+| 9  | Find hotel & restaurant   promo.                                                      | 13                |   |   |
