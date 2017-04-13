@@ -14,5 +14,11 @@ Welcome to the Nearwander wiki!
 |    | Total                                                                                 | 87                |   |   |
 
 Sprint 1 Done ::
-| 1  | As a travel I can login using   Google and Facebook Account or I can sign-up manually | 8                 |   |   |
+| No | Product Backlog                                                                      | Effort Estimation |   |   |
+|----|--------------------------------------------------------------------------------------|-------------------|---|---|
+| 1  | As a travel I can login using, Google and Facebook Account or I can sign-up manually | 8                 |   |   |
+|    |                                                                                      |                   |   |   |
+|    |                                                                                      |                   |   |   |
+
+
 
