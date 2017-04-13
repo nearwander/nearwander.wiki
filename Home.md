@@ -12,3 +12,7 @@ Welcome to the Nearwander wiki!
 | 8  | I can give feedback and rate to   another friends                                     | 8                 |   |   |
 | 9  | Find hotel & restaurant   promo.                                                      | 13                |   |   |
 |    | Total                                                                                 | 87                |   |   |
+
+Sprint 1 Done ::
+| 1  | As a travel I can login using   Google and Facebook Account or I can sign-up manually | 8                 |   |   |
+
