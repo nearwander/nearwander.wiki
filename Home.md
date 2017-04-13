@@ -13,6 +13,7 @@ Welcome to the Nearwander wiki!
 | 9  | Find hotel & restaurant   promo.                                                      | 13                |   |   |
 |    | Total                                                                                 | 87                |   |   |
 
+
 |    | Sprint 1 Done                                                                        |                   |   |   |
 |----|--------------------------------------------------------------------------------------|-------------------|---|---|
 | No | Product Backlog                                                                      | Effort Estimation |   |   |
@@ -20,4 +21,8 @@ Welcome to the Nearwander wiki!
 |    |                                                                                      |                   |   |   |
 
 
-
+|    | Sprint 2 Done                            |                   |   |   |
+|----|------------------------------------------|-------------------|---|---|
+| No | Product Backlog                          | Effort Estimation |   |   |
+| 2  | I can set up my profile and,share photos | 8                 |   |   |
+|    |                                          |                   |   |   |
